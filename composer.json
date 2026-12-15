@@ -18,8 +18,8 @@
         }
     ],
     "require": {
-        "moox/cache": "5.3.1",
-        "moox/core": "5.3.1"
+        "moox/cache": "5.3.2",
+        "moox/core": "5.3.2"
     },
     "autoload": {
         "psr-4": {
@@ -38,7 +38,7 @@
     },
     "prefer-stable": true,
     "require-dev": {
-        "moox/devtools": "5.3.1"
+        "moox/devtools": "5.3.2"
     },
     "config": {
         "allow-plugins": {
